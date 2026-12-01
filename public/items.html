@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Items | CampusFind</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="/" class="logo">CampusFind</a>
+
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/items.html">Browse Items</a>
+                <a href="/report.html">Report Item</a>
+                <a href="/dashboard.html">Dashboard</a>
+                <a href="/login.html">Login</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="items-container">
+
+        <div class="page-heading">
+
+            <h1>Lost & Found Items</h1>
+
+            <p>Discover lost and found belongings across campus.</p>
+
+        </div>
+        <!-- Search and Filters -->
+
+<form id="filterForm" class="filter-container">
+
+    <input type="text"
+           id="search"
+           placeholder="Search items...">
+
+    <select id="type">
+
+        <option value="">All Types</option>
+        <option value="lost">Lost</option>
+        <option value="found">Found</option>
+
+    </select>
+
+    <select id="category">
+
+        <option value="">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Books">Books</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Documents">Documents</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Others">Others</option>
+
+    </select>
+
+    <input type="text"
+           id="location"
+           placeholder="Enter location">
+
+    <select id="sort">
+
+        <option value="newest">Newest First</option>
+        <option value="oldest">Oldest First</option>
+
+    </select>
+
+    <button type="submit" class="btn btn-primary">
+        Search
+    </button>
+
+    <button type="reset" class="btn btn-secondary">
+        Reset
+    </button>
+
+</form>
+        <p id="message" role="status">Loading items...</p>
+
+        <div id="itemsList" class="items-grid"></div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CampusFind.</p>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/items.js"></script>
+
+</body>
+</html>

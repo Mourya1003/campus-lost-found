@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | CampusFind</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="/" class="logo">CampusFind</a>
+
+            <div class="nav-links"></div>
+
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <div class="dashboard-heading">
+
+            <h1 id="welcomeMessage">Admin Dashboard</h1>
+
+            <p>Manage reported items and ownership claims.</p>
+
+        </div>
+
+        <p id="message" role="status"></p>
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Items</h3>
+                <h2 id="totalItems">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Claims</h3>
+                <h2 id="totalClaims">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Claims</h3>
+                <h2 id="pendingClaims">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved Items</h3>
+                <h2 id="resolvedItems">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Manage Claims -->
+
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Manage Claims</h2>
+            </div>
+
+            <div id="claimsList" class="items-grid"></div>
+
+        </section>
+
+        <!-- All Reported Items -->
+
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>All Reported Items</h2>
+            </div>
+
+            <div id="allItems" class="items-grid"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CampusFind.</p>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/admin.js"></script>
+
+</body>
+</html>

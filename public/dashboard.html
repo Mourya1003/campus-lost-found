@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard | CampusFind</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="/" class="logo">CampusFind</a>
+
+            <div class="nav-links"></div>
+
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <div class="dashboard-heading">
+
+            <h1 id="welcomeMessage">User Dashboard</h1>
+
+            <p>Manage your reported items and claims.</p>
+
+            <p id="userEmail"></p>
+
+        </div>
+
+        <p id="message" role="status"></p>
+
+        <!-- Statistics -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Reports</h3>
+                <h2 id="totalReports">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Claims</h3>
+                <h2 id="totalClaims">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Claims</h3>
+                <h2 id="pendingClaims">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved Reports</h3>
+                <h2 id="resolvedReports">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Personally Reported Items -->
+
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+
+                <h2>My Reported Items</h2>
+
+                <a href="/report.html"
+                   class="btn btn-primary">
+                    + Report Item
+                </a>
+
+            </div>
+
+            <div id="myItems" class="items-grid"></div>
+
+        </section>
+
+        <!-- My Claims -->
+
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+
+                <h2>My Claims</h2>
+
+                <a href="/items.html"
+                   class="btn btn-primary">
+                    Browse Items
+                </a>
+
+            </div>
+
+            <div id="myClaims" class="items-grid"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CampusFind.</p>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/dashboard.js"></script>
+
+</body>
+</html>
